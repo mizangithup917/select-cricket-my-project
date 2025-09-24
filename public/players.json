@@ -1,0 +1,170 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/5hJGLr3N/Shakib-Al-Hasan.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 9.2,
+      "bowling": 9.8,
+      "overall": 9.5
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "6.8 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/5XwCC093/tamim.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": {
+      "batting": 9.1,
+      "bowling": 2.5,
+      "overall": 8.5
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off-break",
+    "price": "6.5 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/DPMt8fxf/musfik.jpg",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper-Batsman",
+    "rating": {
+      "batting": 8.9,
+      "bowling": 1.0,
+      "overall": 8.7
+    },
+    "bating_style": "Right-handed",
+    "bowling_style": "N/A",
+    "price": "5.9 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Fkygjz1s/Muarfizur.jpg",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "rating": {
+      "batting": 3.0,
+      "bowling": 9.4,
+      "overall": 8.8
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Left-arm medium-fast",
+    "price": "6.2 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/93bgZsYN/moeen-ali.jpg",
+    "player_name": "Moeen Ali",
+    "player_country": "England",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 8.5,
+      "bowling": 8.7,
+      "overall": 8.6
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off-break",
+    "price": "7.5 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/q37K9WCH/Nawaz.jpg",
+    "player_name": "Mohammad Nawaz",
+    "player_country": "Pakistan",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 7.8,
+      "bowling": 8.9,
+      "overall": 8.3
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "5.5 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/HfQ47nYp/Alex-Hales.jpg",
+    "player_name": "Alex Hales",
+    "player_country": "England",
+    "player_role": "Batsman",
+    "rating": {
+      "batting": 9.3,
+      "bowling": 0.5,
+      "overall": 8.1
+    },
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm medium",
+    "price": "7.0 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/XZgkVhxY/rashid-khan.jpg",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 8.0,
+      "bowling": 9.9,
+      "overall": 9.7
+    },
+    "bating_style": "Right-handed",
+    "bowling_style": "Leg-break",
+    "price": "8.5 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/x8DRpm8v/Andre-Russell.jpg",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 9.6,
+      "bowling": 8.8,
+      "overall": 9.2
+    },
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm fast",
+    "price": "9.0 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/VXZHWnB/Litton-Das.jpg",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper-Batsman",
+    "rating": {
+      "batting": 8.7,
+      "bowling": 1.0,
+      "overall": 8.5
+    },
+    "bating_style": "Right-handed",
+    "bowling_style": "N/A",
+    "price": "5.8 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Y42QCGsC/Dawid-Malan.jpg",
+    "player_name": "Dawid Malan",
+    "player_country": "England",
+    "player_role": "Batsman",
+    "rating": {
+      "batting": 9.0,
+      "bowling": 2.0,
+      "overall": 8.2
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Leg-break",
+    "price": "6.3 million BDT"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Nn2H6WQV/Kyle-Mayers.jpg",
+    "player_name": "Kyle Mayers",
+    "player_country": "West Indies",
+    "player_role": "All-rounder",
+    "rating": {
+      "batting": 8.6,
+      "bowling": 7.5,
+      "overall": 8.1
+    },
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm medium",
+    "price": "5.7 million BDT"
+  }
+]
